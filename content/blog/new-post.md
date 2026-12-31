@@ -5,8 +5,8 @@ slug = "tsumego-solver"
 draft = false
 
 [extra]
-og_image = "images/new-post/2d836221cfb0.png"
-og_image_alt = "様々なコウ"
+og_image = "images/new-post/tsumego-solver-og.png"
+og_image_alt = "詰碁ソルバが黒番の局面をコウと判定し、初手ごとの評価を示す画面"
 +++
 
 ## はじめに
